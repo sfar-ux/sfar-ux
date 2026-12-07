@@ -23,7 +23,7 @@
 <!-- Social Connect Buttons -->
 <p align="center">
   <a href="https://github.com/sfar-ux?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-20+-10B981?style=flat-square&logo=github&logoColor=white" alt="Repos" />
+    <img src="https://img.shields.io/badge/Repositories-22+-10B981?style=flat-square&logo=github&logoColor=white" alt="Repos" />
   </a>
   <a href="mailto:faizanalisfar1432@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-faizanalisfar1432@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
@@ -102,6 +102,19 @@ Current Goal: Building low-latency voice-driven assistants & interactive WebGL p
       </div>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <div align="left">
+        <b>🧠 LeetCode & DSA Solutions</b> &nbsp; <img src="https://img.shields.io/badge/🔥%20UPDATING-F59E0B?style=flat-square" alt="Updating" />
+        <br/><br/>
+        Curated repository of algorithmic problem-solving and Data Structures & Algorithms solutions in Python, focused on time/space complexity optimization.
+        <br/><br/>
+        <code>Python</code> • <code>Algorithms</code> • <code>Data Structures</code> • <code>Problem Solving</code>
+        <br/><br/>
+        👉 <a href="https://github.com/sfar-ux/leetcode-solutions-"><b>Explore Source Code »</b></a>
+      </div>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -143,11 +156,18 @@ Current Goal: Building low-latency voice-driven assistants & interactive WebGL p
 <br/>
 
 <div align="center">
+  <!-- Profile Details & Contribution Graph -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sfar-ux&theme=tokyonight" alt="Profile Details" />
+</div>
+
+<br/>
+
+<div align="center">
   <!-- GitHub Overall Stats -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sfar-ux&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=94A3B8" alt="GitHub Stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sfar-ux&theme=tokyonight" alt="GitHub Stats" height="175" />
   &nbsp;
   <!-- Top Languages Card -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sfar-ux&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=94A3B8" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sfar-ux&theme=tokyonight" alt="Top Languages" height="175" />
 </div>
 
 ---
