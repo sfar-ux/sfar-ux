@@ -15,9 +15,7 @@
   <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-00F0FF?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status" />
   <img src="https://img.shields.io/badge/LOCATION-DELHI%20NCR%2C%20INDIA-1E293B?style=for-the-badge&logo=googlemaps&logoColor=00F0FF" alt="Location" />
   <img src="https://img.shields.io/badge/DEGREE-B.TECH%20CSE%20'28-1E293B?style=for-the-badge&logo=codeforces&logoColor=00F0FF" alt="Education" />
-  <a href="#github-stats">
-    <img src="https://komarev.com/ghpvc/?username=sfar-ux&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge" alt="Profile Views" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=sfar-ux&label=PROFILE+VIEWS&color=00F0FF&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <!-- Social Connect Buttons -->
@@ -141,45 +139,6 @@ Current Goal: Building low-latency voice-driven assistants & interactive WebGL p
 #### DevOps, Cloud & Tooling
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,vercel,linux,postman,vscode&theme=dark" alt="DevOps & Tools" />
 
-</div>
-
----
-
-<a name="github-stats"></a>
-### 📊 GitHub Activity & Analytics
-
-<div align="center">
-  <!-- Glowing Streak Stats -->
-  <img src="https://streak-stats.demolab.com?user=sfar-ux&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=00F0FF&currStreakLabel=00F0FF" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- Profile Details & Contribution Graph -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sfar-ux&theme=tokyonight" alt="Profile Details" />
-</div>
-
-<br/>
-
-<div align="center">
-  <!-- GitHub Overall Stats -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sfar-ux&theme=tokyonight" alt="GitHub Stats" height="175" />
-  &nbsp;
-  <!-- Top Languages Card -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sfar-ux&theme=tokyonight" alt="Top Languages" height="175" />
-</div>
-
----
-
-### 🐍 Contribution Activity Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sfar-ux/sfar-ux/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sfar-ux/sfar-ux/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sfar-ux/sfar-ux/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
 </div>
 
 ---
